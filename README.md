@@ -1,4 +1,6 @@
-# Streamaze UI – Dashboard
+
+
+# Streamaze UI – Dashboard
 
 This is the individual React component for Streamaze. It relies on other components to function well.
 
@@ -28,6 +30,8 @@ $ cd streamaze-ui
 $ npm install
 $ npm start
 ```
+
+> **Note:** The `start` script is configured with `BROWSER=none`, so your browser will not launch automatically. You will need to manually open `http://localhost:3000` in your browser.
 
 ## Environment Variables
 
